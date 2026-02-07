@@ -1,0 +1,5 @@
+relation,child_unique_values,parent_unique_values,missing_fk_count,missing_fk_pct,is_ok,missing_sample
+orders.customer_id → customers,99441,99441,0,0.0,True,[]
+payments.order_id → orders,99440,99441,0,0.0,True,[]
+order_items.order_id → orders,98666,99441,0,0.0,True,[]
+order_items.product_id → products,32951,32951,0,0.0,True,[]

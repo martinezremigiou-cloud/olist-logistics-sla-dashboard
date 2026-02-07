@@ -1,0 +1,5 @@
+stage,n_total,n_valid,n_null,n_negative_raw,n_used,mean_days,p50_days,p90_days,p95_days,p99_days,max_days
+approval_time_days,99441,99281,160,0,99281,0.43,0.01,1.44,2.02,3.76,187.88
+preparation_time_days,99441,97644,1797,1359,96285,2.86,1.85,6.03,8.16,17.21,125.76
+shipping_time_days,99441,96475,2966,23,96452,9.33,7.1,18.9,24.21,40.98,205.19
+purchase_to_carrier_days,99441,97658,1783,166,97492,3.24,2.21,6.42,8.89,17.82,125.78

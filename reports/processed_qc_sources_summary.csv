@@ -1,0 +1,6 @@
+table,n_rows,n_cols,memory_mb,key_cols,n_key_duplicates,has_duplicates,null_order_id,pct_null_order_id,null_customer_id,pct_null_customer_id,null_customer_state,pct_null_customer_state,null_payment_type,pct_null_payment_type,null_product_id,pct_null_product_id,null_product_category_name,pct_null_product_category_name
+orders,99441,8,26.93,order_id,0,False,0.0,0.0,0.0,0.0,,,,,,,,
+customers,99441,5,29.62,customer_id,0,False,,,0.0,0.0,0.0,0.0,,,,,,
+payments,103886,5,17.81,"order_id,payment_sequential",0,False,0.0,0.0,,,,,0.0,0.0,,,,
+order_items,112650,7,32.12,"order_id,order_item_id",0,False,0.0,0.0,,,,,,,0.0,0.0,,
+products,32951,9,6.79,product_id,0,False,,,,,,,,,0.0,0.0,610.0,1.85

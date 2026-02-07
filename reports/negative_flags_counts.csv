@@ -1,0 +1,7 @@
+flag,count,pct_of_total
+has_negative_approval,0,0.0
+has_negative_preparation,1359,1.37
+has_negative_shipping,23,0.02
+has_negative_purchase_to_carrier,166,0.17
+has_negative_end_to_end,0,0.0
+has_negative_any,1382,1.39

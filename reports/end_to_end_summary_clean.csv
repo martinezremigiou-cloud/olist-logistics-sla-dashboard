@@ -1,0 +1,2 @@
+stage,n_total,n_valid,n_null,n_negative_raw,n_used,mean_days,p50_days,p90_days,p95_days,p99_days,max_days
+end_to_end,99441,96476,2965,0,96476,12.56,10.22,23.1,29.28,46.05,209.63
